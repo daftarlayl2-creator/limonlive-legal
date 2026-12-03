@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="طلب حذف حساب Limon Live">
+  <title>حذف الحساب — Limon Live</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b1020;
+      --surface: #151c35;
+      --border: #2a3558;
+      --text: #e8ecf8;
+      --muted: #aab4d4;
+      --accent: #b6ff3b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.9;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    h1, h2 { line-height: 1.4; }
+    h1 { color: var(--accent); font-size: clamp(1.7rem, 4vw, 2.1rem); margin: 0 0 8px; }
+    h2 { margin-top: 2rem; font-size: 1.15rem; }
+    p { margin: 0.7rem 0; }
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    a:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      margin: 20px 0;
+    }
+    .card p:first-child { margin-top: 0; }
+    .card p:last-child { margin-bottom: 0; }
+    .muted { color: var(--muted); font-size: 0.95rem; }
+    code {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 2px 6px;
+      direction: rtl;
+      unicode-bidi: plaintext;
+    }
+    ul { padding-inline-start: 1.4rem; }
+    li { margin: 0.35rem 0; }
+    footer {
+      margin-top: 2.5rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    @media print {
+      :root { color-scheme: light; }
+      body { background: #fff; color: #111; }
+      a { color: #0645ad; }
+      .card { background: #fff; border-color: #bbb; }
+      h1 { color: #111; }
+      .muted, footer { color: #444; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>حذف الحساب — Limon Live</h1>
+    <p class="muted">آخر تحديث: 3 ديسمبر 2026</p>
+
+    <div class="card">
+      <h2>من داخل التطبيق</h2>
+      <p>
+        افتح تطبيق <strong>Limon Live</strong>، ثم:
+        <code>الإعدادات ← الحساب ← حذف الحساب</code>.
+        أكّد الحذف، وسيُحذف حساب المصادقة والبيانات المرتبطة به من Supabase.
+      </p>
+      <p class="muted">
+        المتابعات والمفضلة والإعدادات المحلية على جهازك لا تُحذف تلقائياً.
+        يمكنك مسحها من إعدادات التطبيق أو من إعدادات الجهاز.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>طلب حذف عبر البريد</h2>
+      <p>
+        إذا لم تتمكن من استخدام التطبيق، أرسل طلباً من نفس البريد المرتبط بالحساب إلى
+        <a href="mailto:support@limonlive.com?subject=%D8%B7%D9%84%D8%A8%20%D8%AD%D8%B0%D9%81%20%D8%AD%D8%B3%D8%A7%D8%A8%20Limon%20Live">support@limonlive.com</a>
+        واكتب في الموضوع: <strong>طلب حذف حساب Limon Live</strong>.
+      </p>
+      <p>
+        سنتحقق من الطلب ونحذف الحساب خلال مدة معقولة، وسنرد عليك بتأكيد.
+      </p>
+      <p class="muted">
+        لن نطلب منك كلمة المرور عبر البريد الإلكتروني. لا ترسل كلمة المرور أو رموز
+        الدخول في رسالة الحذف.
+      </p>
+    </div>
+
+    <h2>ما الذي يُحذف؟</h2>
+    <ul>
+      <li>البريد الإلكتروني والاسم المعروض المرتبط بالحساب.</li>
+      <li>معرّف المستخدم ورموز الجلسة المرتبطة بالحساب على الخادم.</li>
+      <li>أي بيانات حساب أخرى مخزنة في Supabase.</li>
+    </ul>
+    <p class="muted">
+      قد تبقى نسخ احتياطية مؤقتة لمدة محدودة، ثم تُمحى حسب دورة النسخ الاحتياطي.
+    </p>
+
+    <h2>سياسة الخصوصية</h2>
+    <p>
+      <a href="https://limonlive.com/privacy">اقرأ سياسة الخصوصية الكاملة</a>
+    </p>
+
+    <footer>
+      <p>
+        للتواصل:
+        <a href="mailto:support@limonlive.com">support@limonlive.com</a>
+      </p>
+      <p>Limon Live — MounaDev Labs — Abdelaziz Mounadel</p>
+    </footer>
+  </main>
+</body>
+</html>
